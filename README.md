@@ -89,14 +89,20 @@ ICARUS/
 - Visual Studio 2022（C++によるデスクトップ開発、MSVC v143、Windows SDK）
 - DirectX 11対応のグラフィックス環境
 - DirectX Tool Kit（NuGet: `directxtk_desktop_win10` 2026.5.8.1）
-- Assimp（使用バージョンおよび導入方法は確認中）
+- Assimp 6.0.4（vcpkg: `assimp:x64-windows` 6.0.4#3、MSBuild統合）
 
 ### 手順
 
 1. リポジトリを取得し、`FlightGame.sln` をVisual Studioで開きます。
 2. ソリューションの構成を `Release`、プラットフォームを `x64` に設定します（開発時は `Debug | x64` でも可）。
 3. ソリューションのNuGetパッケージを復元します。`packages.config` に記載されたバージョンのDirectX Tool Kitが必要です。
-4. Assimpを使用できるようにインクルードパス・リンク設定を整えます。vcpkgで管理している場合は、使用環境に対応したAssimpと統合設定が必要です。詳細な導入手順は確認中です。
+4. vcpkgでAssimp（`assimp:x64-windows`）を導入し、Visual Studio（MSBuild）との統合を設定します。開発環境では6.0.4#3を使用しています。別のPCでは、以下をvcpkgのインストール済みフォルダで実行できます。ただし、取得するバージョンはvcpkgのポート定義に依存するため、同じバージョンで再現するには対応するポート定義を使用してください。
+
+   ```cmd
+   vcpkg.exe install assimp:x64-windows
+   vcpkg.exe integrate install
+   ```
+
 5. ソリューションをビルドします。`MeshContentTask` が見つからない場合は、Visual Studioのインストール環境で対応するビルドカスタマイズが利用できるか確認してください。
 6. Visual Studioから起動します。アセット参照はプロジェクトルートを基準とする相対パスであるため、必要に応じて作業ディレクトリをプロジェクトルートに設定してください。
 

@@ -29,12 +29,15 @@ ICARUSは第三者のテンプレート、ライブラリおよび描画技術�
 
 - 提供元：Assimp Team
 - ライセンス：BSD 3-Clause License（付属コンポーネント・データには個別条件があります）
+- 使用バージョン：6.0.4（vcpkgポートリビジョン3、`assimp:x64-windows` 6.0.4#3）
 - 用途：FBX等の3Dモデルの読み込み
 - 関連ファイル：`Src/Framework/Graphics/Model/Model.h`、`Src/Framework/Graphics/Model/Model.cpp`
 - 公式プロジェクト：[assimp/assimp](https://github.com/assimp/assimp)
-- ライセンス原文：[Assimp_LICENSE.txt](Licenses/Assimp_LICENSE.txt)
+- ライセンス原文：[Assimp_LICENSE.txt](Licenses/Assimp_LICENSE.txt)（[公式v6.0.4タグ](https://github.com/assimp/assimp/blob/v6.0.4/LICENSE)）
 
-**使用バージョンは未確認です。** 添付のライセンスは公式リポジトリのmasterブランチで確認した参考原文であり、使用中のバージョンと一致していることを保証するものではありません。公開前に、実際にインストールしたAssimpのバージョンに対応するLICENSE・COPYRIGHT等の通知に置き換えてください。追加の依存ライブラリを同梱する場合も、それぞれの条件に従ってください。
+使用バージョンは開発環境の `vcpkg list` により確認しました。ライセンスは公式のv6.0.4タグから取得した原文です。[vcpkgのバージョン定義](https://github.com/microsoft/vcpkg/blob/master/versions/a-/assimp.json) で6.0.4#3に対応するポートの定義を確認し、アップストリームの同じタグとLICENSEを使用することを確認しました。
+
+将来Assimpやその依存ライブラリのバイナリを配布する際は、各パッケージの `share/<package>/copyright` 等の通知を確認し、配布物に必要な原文を同梱してください。
 
 ## ACES Filmic Tone Mapping Curve（技術クレジット）
 
