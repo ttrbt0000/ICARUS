@@ -1,0 +1,472 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Assets">
+      <UniqueIdentifier>c1ba0b77-47d9-456b-b83f-80d0e38eefff</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dds;dlg;fbx;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tga;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Src">
+      <UniqueIdentifier>{8e042385-c248-41c8-8f3b-8a89471c5c3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application">
+      <UniqueIdentifier>{bd5e4ab6-017a-4276-83cd-8b22657516dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework">
+      <UniqueIdentifier>{d5a04b85-5f7b-485c-8a64-ec670b6238d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scenes">
+      <UniqueIdentifier>{62dc3c0c-53a4-4c7f-901d-82ecdd17b72e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scenes\BaseScene">
+      <UniqueIdentifier>{8bbb0d39-f897-4177-ad30-f645abb7b543}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Common">
+      <UniqueIdentifier>{76403175-d2f2-4bc2-9078-dff29c8526f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Camera">
+      <UniqueIdentifier>{38b8e483-67b7-41bc-99a0-979b2f1a37ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scenes\GameScene">
+      <UniqueIdentifier>{01880dcf-dde3-4e33-92e6-21e67df54f36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scenes\TitleScene">
+      <UniqueIdentifier>{b02de636-3230-434a-ad16-25e796da9f37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders">
+      <UniqueIdentifier>{c37f0b60-0ac1-4fdd-865d-bec3cde43094}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Scenes\ResultScene">
+      <UniqueIdentifier>{22a0d2f3-7d3d-4c63-a280-3d14c52938e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Sound">
+      <UniqueIdentifier>{e102cc5f-94e3-4125-bb5b-4d8de0ce1e6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Effects">
+      <UniqueIdentifier>{b6648ebb-1119-4639-a988-8120a535736a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Effects\ThrusterEffect">
+      <UniqueIdentifier>{8eae0785-23fe-4635-9ea2-e4c5c9b9d8c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Effects\HeatDistortionEffect">
+      <UniqueIdentifier>{a87a540a-278a-4508-bc0e-d2be5fba7667}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Config">
+      <UniqueIdentifier>{7cecc4a3-e4bf-4221-bafa-72b7451a831e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\World">
+      <UniqueIdentifier>{38a254f3-944f-4d73-9a3a-6eaeb147f69e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\World\Aircraft">
+      <UniqueIdentifier>{7ee84a9a-4400-404e-ba7d-12a76ab3cf8e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Controllers">
+      <UniqueIdentifier>{32cd7a78-3689-48de-8a65-d897c28020bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Input">
+      <UniqueIdentifier>{7143f93e-ff2f-4b59-87f9-2febdc2b5737}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Systems">
+      <UniqueIdentifier>{03716c6c-1d24-45c5-9569-a681b748bf8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Controllers\Player">
+      <UniqueIdentifier>{e5a07297-9689-4b4f-8d04-989d5c0c318f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Systems\Weapon">
+      <UniqueIdentifier>{8c7b64b0-0182-4402-bd05-e20140d68a81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Systems\Projectile">
+      <UniqueIdentifier>{3973cac0-ee24-438d-83ac-0e5584d817e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Controllers\EnemyAI">
+      <UniqueIdentifier>{42d35d9a-17f4-4351-9e7b-ed1296b274a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Systems\Collision">
+      <UniqueIdentifier>{ce1e51e0-a596-4303-9245-ee156dde742b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\World\SAM">
+      <UniqueIdentifier>{025e3ef8-9ecc-44c2-a07b-22812eb6306c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\World\Terrain">
+      <UniqueIdentifier>{028277ad-3068-4138-bca2-e0c4d538e8f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\World\Stage">
+      <UniqueIdentifier>{0a3b6ed0-b719-4d63-b646-14552d431844}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Camera\ChaseCamera">
+      <UniqueIdentifier>{c081a0e0-74a7-4aca-93fa-30a9a99347e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Camera\CockpitCamera">
+      <UniqueIdentifier>{bfda7ffb-8b00-4eca-ba76-1abff9f2fe25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Camera\CinematicCamera">
+      <UniqueIdentifier>{5697ebf8-4daa-402b-8b5b-0957e8e293d8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\UI">
+      <UniqueIdentifier>{e16f4e3f-31f3-4e57-a368-b3bdf37fb670}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\UI\GameHUD">
+      <UniqueIdentifier>{8cbe9b72-5662-43c9-b426-bb7043e9dbd3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Effects\WingtipVaporEffect">
+      <UniqueIdentifier>{b720fbac-6cbe-42bf-80a2-5972c3ad017b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders\Shadow">
+      <UniqueIdentifier>{ca34ec26-946b-4c2f-97c0-2552141af94c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Rendering">
+      <UniqueIdentifier>{685e53b3-55c4-4010-b76b-62f2a8716311}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders\Atmosphere">
+      <UniqueIdentifier>{c5c35218-5283-4956-96c7-afc61a6f28c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\DebugTools">
+      <UniqueIdentifier>{a4709ad9-4ec2-4bd0-8c85-7b625ae54d53}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Rendering\Atmosphere">
+      <UniqueIdentifier>{489c756c-1bd4-446f-aceb-89bdd10304bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Rendering\Aircraft">
+      <UniqueIdentifier>{f6d9ceb8-a572-4084-949d-9014ad139415}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Rendering\Terrain">
+      <UniqueIdentifier>{4b7a6012-dc3a-40ed-94ee-f4a8cb85456d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Application\Rendering\SceneShadow">
+      <UniqueIdentifier>{dd4c9714-d15a-48fd-933c-ab79601fcb4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Graphics">
+      <UniqueIdentifier>{e8001b43-b23d-489d-b3ee-36d493380f97}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Graphics\Model">
+      <UniqueIdentifier>{28f71d75-cff0-4d50-85a6-bd6fad9ed986}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Graphics\Shadow">
+      <UniqueIdentifier>{d168e474-d5ac-4841-8d90-26e7c3b56d37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders\HeatDistortion">
+      <UniqueIdentifier>{ae1d9db1-7991-4bfc-b9fa-890137e508fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders\Thruster">
+      <UniqueIdentifier>{38199163-77b4-4364-8bda-fb9051f7d19b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders\Model">
+      <UniqueIdentifier>{b482371f-d198-4968-bd3f-c3a7be9ed409}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Src\Framework\Shaders\PostProcess">
+      <UniqueIdentifier>{df532426-71b8-4e3b-9b08-dc0f8ac8090d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Src\pch.h">
+      <Filter>Src</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Game.h">
+      <Filter>Src\Application</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Scenes\BaseScene\BaseScene.h">
+      <Filter>Src\Application\Scenes\BaseScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Common\DeviceResources.h">
+      <Filter>Src\Framework\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Common\StepTimer.h">
+      <Filter>Src\Framework\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Scenes\TitleScene\TitleScene.h">
+      <Filter>Src\Application\Scenes\TitleScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Scenes\GameScene\GameScene.h">
+      <Filter>Src\Application\Scenes\GameScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Scenes\SceneManager.h">
+      <Filter>Src\Application\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Scenes\ResultScene\ResultScene.h">
+      <Filter>Src\Application\Scenes\ResultScene</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Sound\SoundManager.h">
+      <Filter>Src\Framework\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Effects\ThrusterEffect\ThrusterEffect.h">
+      <Filter>Src\Application\Effects\ThrusterEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Effects\HeatDistortionEffect\HeatDistortionEffect.h">
+      <Filter>Src\Application\Effects\HeatDistortionEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Config\PlayerControls.h">
+      <Filter>Src\Application\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\World\GameWorld.h">
+      <Filter>Src\Application\World</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\World\Aircraft\Aircraft.h">
+      <Filter>Src\Application\World\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\World\Aircraft\AircraftCommand.h">
+      <Filter>Src\Application\World\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Input\InputManager.h">
+      <Filter>Src\Framework\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Controllers\EnemyAI\EnemyAIController.h">
+      <Filter>Src\Application\Controllers\EnemyAI</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Systems\Projectile\ProjectileSystem.h">
+      <Filter>Src\Application\Systems\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Systems\Weapon\WeaponSystem.h">
+      <Filter>Src\Application\Systems\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Controllers\Player\PlayerController.h">
+      <Filter>Src\Application\Controllers\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Systems\Collision\CollisionSystem.h">
+      <Filter>Src\Application\Systems\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\World\SAM\SAMSite.h">
+      <Filter>Src\Application\World\SAM</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\World\Terrain\HeightmapTerrain.h">
+      <Filter>Src\Application\World\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\World\Stage\Stage.h">
+      <Filter>Src\Application\World\Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Camera\CameraState.h">
+      <Filter>Src\Application\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Camera\ChaseCamera\ChaseCamera.h">
+      <Filter>Src\Application\Camera\ChaseCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Camera\CockpitCamera\CockpitCamera.h">
+      <Filter>Src\Application\Camera\CockpitCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Camera\CinematicCamera\CinematicCamera.h">
+      <Filter>Src\Application\Camera\CinematicCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\UI\GameHUD\GameHUD.h">
+      <Filter>Src\Application\UI\GameHUD</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Config\FlightTuning.h">
+      <Filter>Src\Application\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Effects\WingtipVaporEffect\WingtipVaporEffect.h">
+      <Filter>Src\Application\Effects\WingtipVaporEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\DebugTools\DebugController.h">
+      <Filter>Src\Application\DebugTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\DebugTools\DebugSettings.h">
+      <Filter>Src\Application\DebugTools</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Camera\CameraManager.h">
+      <Filter>Src\Application\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Rendering\Atmosphere\AtmosphereLighting.h">
+      <Filter>Src\Application\Rendering\Atmosphere</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Rendering\Atmosphere\AtmosphereRenderer.h">
+      <Filter>Src\Application\Rendering\Atmosphere</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Rendering\Aircraft\AircraftRender.h">
+      <Filter>Src\Application\Rendering\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Rendering\SceneShadow\SceneShadowRender.h">
+      <Filter>Src\Application\Rendering\SceneShadow</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Rendering\Terrain\TerrainRender.h">
+      <Filter>Src\Application\Rendering\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Application\Rendering\Aircraft\AircraftEffectRenderer.h">
+      <Filter>Src\Application\Rendering\Aircraft</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Graphics\Model\Model.h">
+      <Filter>Src\Framework\Graphics\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Graphics\Model\ModelRenderer.h">
+      <Filter>Src\Framework\Graphics\Model</Filter>
+    </ClInclude>
+    <ClInclude Include="Src\Framework\Graphics\Shadow\ShadowMap.h">
+      <Filter>Src\Framework\Graphics\Shadow</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Src\pch.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Main.cpp">
+      <Filter>Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Game.cpp">
+      <Filter>Src\Application</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Scenes\SceneManager.cpp">
+      <Filter>Src\Application\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Framework\Common\DeviceResources.cpp">
+      <Filter>Src\Framework\Common</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Scenes\TitleScene\TitleScene.cpp">
+      <Filter>Src\Application\Scenes\TitleScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Scenes\GameScene\GameScene.cpp">
+      <Filter>Src\Application\Scenes\GameScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Scenes\ResultScene\ResultScene.cpp">
+      <Filter>Src\Application\Scenes\ResultScene</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Framework\Sound\SoundManager.cpp">
+      <Filter>Src\Framework\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Effects\ThrusterEffect\ThrusterEffect.cpp">
+      <Filter>Src\Application\Effects\ThrusterEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Effects\HeatDistortionEffect\HeatDistortionEffect.cpp">
+      <Filter>Src\Application\Effects\HeatDistortionEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\World\GameWorld.cpp">
+      <Filter>Src\Application\World</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\World\Aircraft\Aircraft.cpp">
+      <Filter>Src\Application\World\Aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Framework\Input\InputManager.cpp">
+      <Filter>Src\Framework\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Controllers\EnemyAI\EnemyAIController.cpp">
+      <Filter>Src\Application\Controllers\EnemyAI</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Systems\Projectile\ProjectileSystem.cpp">
+      <Filter>Src\Application\Systems\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Systems\Weapon\WeaponSystem.cpp">
+      <Filter>Src\Application\Systems\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Controllers\Player\PlayerController.cpp">
+      <Filter>Src\Application\Controllers\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Systems\Collision\CollisionSystem.cpp">
+      <Filter>Src\Application\Systems\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\World\SAM\SAMSite.cpp">
+      <Filter>Src\Application\World\SAM</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\World\Terrain\HeightmapTerrain.cpp">
+      <Filter>Src\Application\World\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Camera\ChaseCamera\ChaseCamera.cpp">
+      <Filter>Src\Application\Camera\ChaseCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Camera\CockpitCamera\CockpitCamera.cpp">
+      <Filter>Src\Application\Camera\CockpitCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Camera\CinematicCamera\CinematicCamera.cpp">
+      <Filter>Src\Application\Camera\CinematicCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\UI\GameHUD\GameHUD.cpp">
+      <Filter>Src\Application\UI\GameHUD</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Effects\WingtipVaporEffect\WingtipVaporEffect.cpp">
+      <Filter>Src\Application\Effects\WingtipVaporEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\DebugTools\DebugController.cpp">
+      <Filter>Src\Application\DebugTools</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Camera\CameraManager.cpp">
+      <Filter>Src\Application\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Rendering\Atmosphere\AtmosphereRenderer.cpp">
+      <Filter>Src\Application\Rendering\Atmosphere</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Application\Rendering\Aircraft\AircraftEffectRenderer.cpp">
+      <Filter>Src\Application\Rendering\Aircraft</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Framework\Graphics\Model\Model.cpp">
+      <Filter>Src\Framework\Graphics\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Framework\Graphics\Model\ModelRenderer.cpp">
+      <Filter>Src\Framework\Graphics\Model</Filter>
+    </ClCompile>
+    <ClCompile Include="Src\Framework\Graphics\Shadow\ShadowMap.cpp">
+      <Filter>Src\Framework\Graphics\Shadow</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="resource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="directx.ico">
+      <Filter>Assets</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <Manifest Include="settings.manifest">
+      <Filter>Assets</Filter>
+    </Manifest>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Src\Framework\Shaders\Atmosphere\AtmosphereCommon.hlsli">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </None>
+    <None Include="Src\Framework\Shaders\Atmosphere\SkyViewMapping.hlsli">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </None>
+    <None Include="Src\Framework\Shaders\PostProcess\ToneMappingCommon.hlsli">
+      <Filter>Src\Framework\Shaders\PostProcess</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Src\Framework\Shaders\Shadow\ShadowDepthVS.hlsl">
+      <Filter>Src\Framework\Shaders\Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Atmosphere\TransmittanceLUTPS.hlsl">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Atmosphere\AtmospherePS.hlsl">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Atmosphere\AtmosphereVS.hlsl">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Atmosphere\SkyViewLUTPS.hlsl">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Atmosphere\MultiScatteringLUTPS.hlsl">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Atmosphere\AerialPerspectiveLUTPS.hlsl">
+      <Filter>Src\Framework\Shaders\Atmosphere</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Thruster\ThrusterPS.hlsl">
+      <Filter>Src\Framework\Shaders\Thruster</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Thruster\ThrusterVS.hlsl">
+      <Filter>Src\Framework\Shaders\Thruster</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Model\ModelPS.hlsl">
+      <Filter>Src\Framework\Shaders\Model</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\Model\ModelVS.hlsl">
+      <Filter>Src\Framework\Shaders\Model</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\HeatDistortion\HeatDistortionPS.hlsl">
+      <Filter>Src\Framework\Shaders\HeatDistortion</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\HeatDistortion\HeatDistortionVS.hlsl">
+      <Filter>Src\Framework\Shaders\HeatDistortion</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\PostProcess\SpeedBlurPS.hlsl">
+      <Filter>Src\Framework\Shaders\PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\PostProcess\TerrainMotionBlurPS.hlsl">
+      <Filter>Src\Framework\Shaders\PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\PostProcess\TerrainMotionDebugPS.hlsl">
+      <Filter>Src\Framework\Shaders\PostProcess</Filter>
+    </FxCompile>
+    <FxCompile Include="Src\Framework\Shaders\PostProcess\ToneMapPS.hlsl">
+      <Filter>Src\Framework\Shaders\PostProcess</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>
